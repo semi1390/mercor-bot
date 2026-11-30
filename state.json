@@ -1,4 +1,4 @@
 {
- "consecutive_failures": 2,
- "failure_alert_sent": false
+ "consecutive_failures": 3,
+ "failure_alert_sent": true
 }
